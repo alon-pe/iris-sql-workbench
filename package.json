@@ -3,7 +3,7 @@
   "displayName": "IRIS SQL Workbench",
   "description": "Browse the SQL tables and stored procedures of an InterSystems IRIS / Caché namespace and run queries, using the connection of your InterSystems namespace folders.",
   "publisher": "alonpe",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "icon": "media/icon.png",
   "license": "MIT",
   "engines": {
@@ -431,6 +431,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/AlonPeleg/iris-sql-workbench"
+    "url": "https://github.com/alon-pe/iris-sql-workbench"
   }
 }

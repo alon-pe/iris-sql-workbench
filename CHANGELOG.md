@@ -1,5 +1,9 @@
 # Change Log
 
+## [0.4.3]
+
+- Change: the repository link points to the new GitHub account: https://github.com/alon-pe/iris-sql-workbench
+
 ## [0.4.2]
 
 - New: **choose the columns the query reads.** The Columns box has a search, and ticking / unticking does nothing until you press a button: **Run with these** runs the query with only the ticked columns (`SELECT "ID", "Name" ...`; all or none ticked = `SELECT *`), **Hide here** only hides the others on the page (no query). The choice shows as a `columns: ...` chip (click to change, ✕ = back to `*`); filters and sort still work on columns that are not selected. Columns not read yet are listed as *not loaded*.
